@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "Pulse OS",
+    "slug": "pulse-os",
+    "version": "7.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#090C12",
+    "newArchEnabled": true,
+    "platforms": ["android"],
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#090C12"
+    },
+    "android": {
+      "package": "com.pulseos.app",
+      "versionCode": 37,
+      "newArchEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#090C12"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.VIBRATE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.READ_CONTACTS",
+        "android.permission.CAMERA",
+        "android.permission.FLASHLIGHT",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.WAKE_LOCK",
+        "android.permission.BATTERY_STATS"
+      ],
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "icon": "./assets/icon.png",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pulse OS uses your photos only when you attach one to a chat.",
+          "cameraPermission": "Pulse OS uses the camera only when you take a photo to attach to a chat.",
+          "microphonePermission": "Pulse OS uses the microphone for voice input and Hands-Free mode."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Pulse OS uses the microphone for voice input and Hands-Free mode.",
+          "speechRecognitionPermission": "Pulse OS converts your speech to text for voice input and Hands-Free mode.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.tts"
+          ]
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#6366F1"
+        }
+      ],
+      "expo-router"
+    ],
+    "scheme": "pulseos",
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
