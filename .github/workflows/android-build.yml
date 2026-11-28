@@ -37,6 +37,7 @@ jobs:
         with:
           api-level: 34
           ndk-version: r26b
+          cmdline-tools-version: latest
           emulator: false
 
       - name: Cache pnpm dependencies
