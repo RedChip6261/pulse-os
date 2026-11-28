@@ -1,0 +1,10 @@
+node_modules
+.pnpm-store
+.expo
+*.log
+dist
+build
+*.apk
+*.aab
+.env
+*.local
